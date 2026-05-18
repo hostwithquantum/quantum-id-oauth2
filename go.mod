@@ -1,6 +1,6 @@
 module github.com/hostwithquantum/quantum-id-oauth2
 
-go 1.23.4
+go 1.25
 
 require github.com/gorilla/sessions v1.4.0
 
